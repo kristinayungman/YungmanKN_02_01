@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:background="@color/blue">
+
+    <TextView
+        android:layout_marginTop="70dp"
+        android:layout_marginLeft="10dp"
+        android:layout_width="339dp"
+        android:layout_height="28dp"
+        android:text="@string/geom"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <ImageView
+        android:layout_marginTop="60dp"
+        android:layout_marginLeft="105dp"
+        android:layout_width="150dp"
+        android:layout_height="133dp"
+        android:src="@drawable/formm"></ImageView>
+
+    <EditText
+        android:id="@+id/log"
+        android:layout_marginTop="55dp"
+        android:layout_marginLeft="35dp"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:hint="@string/logg"
+        android:background="@drawable/edits"
+       ></EditText>
+    <EditText
+        android:id="@+id/pass"
+        android:layout_marginTop="35dp"
+        android:layout_marginLeft="35dp"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:hint="@string/passs"
+        android:background="@drawable/edits"
+        ></EditText>
+<Button
+    android:layout_marginTop="90dp"
+    android:layout_marginLeft="15dp"
+    android:layout_width="330dp"
+    android:layout_height="50dp"
+    android:background="@drawable/but"
+    android:textColor="@color/white"
+    android:text="@string/reg"
+    android:onClick="go_calk"></Button>
+
+</LinearLayout>

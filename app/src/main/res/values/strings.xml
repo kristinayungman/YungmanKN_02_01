@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">YungmanKristina_bloc2_var1</string>
+    <string name="vib">Выбор фигуры</string>
+    <string name="vibr">Выберите фигуру</string>
+    <string name="dan">Введите данные</string>
+    <string name="rascet">Выполнить расчет</string>
+    <string name="geom">Геометрический калькулятор</string>
+    <string name="rezvc">Результат вычисления</string>
+    <string name="rez">РЕЗУЛЬТАТ</string>
+    <string name="names">Название выбранной фигуры</string>
+    <string name="reg">Регистрация</string>
+    <string name="logg">Введите логин</string>
+    <string name="passs">Введите пароль</string>
+    <array name="types">
+        <item>Треугольник</item>
+        <item>Круг</item>
+    </array>
+</resources>
